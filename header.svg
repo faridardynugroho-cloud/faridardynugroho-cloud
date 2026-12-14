@@ -1,0 +1,41 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #F0F6FC; opacity: 0; animation: fade 1s ease forwards; }
+    .sub   { font: 400 16px 'Segoe UI', Arial, sans-serif; fill: #8B949E; opacity: 0; animation: fade 1s ease 0.5s forwards; }
+    .code  { font: 400 13px 'Courier New', monospace; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes fade  { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A66C2"/>
+      <stop offset="1" stop-color="#58A6FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bg)" stroke="#30363D" stroke-width="2"/>
+
+  <!-- Text -->
+  <text x="48" y="100" class="title">Hi, I'm Farid Ardy Nugroho</text>
+  <rect x="48" y="115" width="64" height="4" rx="2" fill="url(#accent)"/>
+  <text x="48" y="150" class="sub">Full-Stack Developer | Laravel | Flutter | React Native</text>
+
+  <!-- Terminal window -->
+  <rect x="610" y="40" width="240" height="140" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <circle cx="632" cy="60" r="5" fill="#FF5F56"/>
+  <circle cx="650" cy="60" r="5" fill="#FFBD2E"/>
+  <circle cx="668" cy="60" r="5" fill="#27C93F"/>
+  <line x1="610" y1="76" x2="850" y2="76" stroke="#30363D"/>
+
+  <text x="628" y="102" class="code" fill="#7EE787">$ php artisan serve</text>
+  <text x="628" y="124" class="code" fill="#8B949E">Server running...</text>
+  <text x="628" y="146" class="code" fill="#58A6FF">$</text>
+  <rect x="642" y="135" width="8" height="14" fill="#58A6FF" class="cursor"/>
+</svg>
