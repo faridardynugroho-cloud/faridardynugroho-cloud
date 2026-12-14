@@ -46,56 +46,6 @@ I believe great software is not just about writing code, but also about solving 
 
 ---
 
-## 💡 Featured Projects
-
-### 🛒 BelanjaanPasar
-
-**Traditional Market Marketplace & Delivery Platform**
-
-A marketplace application designed to modernize traditional market shopping through mobile technology.
-
-- 🛍️ Marketplace for traditional market products.
-- 🛵 Driver management and delivery system.
-- 🧺 Ngebelanjain – personal shopping assistance service.
-- ⚙️ Laravel REST API and Filament Admin Dashboard.
-- 🐳 Docker-based deployment infrastructure.
-
-**Tech Stack:** Laravel · PHP · MySQL · Filament · React Native · Docker · AWS
-
-🔗 [Mobile Application Repository](https://github.com/faridardynugroho/belanjaan_pasar)
-
-🔗 [Backend Repository](https://github.com/faridardynugroho-cloud/belanjaan_pasar_backend)
-
----
-
-### 🤖 DialoGen
-
-**AI-Powered Educational Mobile Application**
-
-An educational application designed to make learning more engaging through AI-generated quizzes and interactive learning experiences.
-
-- 🧠 AI-powered quiz generation.
-- 📚 Educational content for students.
-- 🌏 Regional language learning.
-- ⚡ AI integration using OpenAI API.
-- 📱 Cross-platform mobile development.
-
-**Tech Stack:** Flutter · Laravel · PHP · MySQL · OpenAI API · Reverb
-
-🔗 [Frontend Repository](https://github.com/faridardynugroho-cloud/dialogen_frontend)
-
-🔗 [Backend Repository](https://github.com/faridardynugroho-cloud/dialogen-backend)
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=faridardynugroho-cloud&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=faridardynugroho-cloud\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faridardynugroho-cloud&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faridardynugroho-cloud\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=faridardynugroho-cloud&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=faridardynugroho-cloud\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
 ## 🎯 Current Focus
 
 - Building and improving scalable backend architectures.
@@ -110,14 +60,12 @@ An educational application designed to make learning more engaging through AI-ge
 
 I'm always open to learning, sharing ideas, and collaborating on interesting projects.
 
-\<p align="center">   \<a href="mailto\:faridardynugroho\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/faridardynugroho-cloud](https://github.com/faridardynugroho-cloud)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faridardynugroho@gmail.com)
 
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faridardynugroho-cloud)
 ---
 
-\<p align="center">
-&#x20; \<i>"Great things are built one commit at a time."\</i> 🚀
-\</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+<p align="center"><i>"Great things are built one commit at a time."</i> 🚀</p>
+
+<p align="center">⭐ Thanks for visiting my profile!</p>
