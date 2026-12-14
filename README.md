@@ -28,27 +28,21 @@ I believe great software is not just about writing code, but also about solving 
 
 ### Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,python,dart,js,ts](https://skillicons.dev/icons?i=php,python,dart,js,ts)" />
-\</p>
+![Languages](https://skillicons.dev/icons?i=php,dart,js,ts)
 
 ### Backend & Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,mysql,redis,docker](https://skillicons.dev/icons?i=laravel,mysql,redis,docker)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=laravel,mysql,redis,docker)
 
 ### Frontend & Mobile
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,reactnative,flutter,expo](https://skillicons.dev/icons?i=react,reactnative,flutter,expo)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=react,vuejs,flutter)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
 ### Tools & Infrastructure
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux](https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux)
 
 **Other technologies:** Laravel Filament, Laravel Sanctum, Pest, Mapbox, Brevo, REST API, and Google Sign-In.
 
