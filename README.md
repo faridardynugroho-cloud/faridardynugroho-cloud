@@ -6,7 +6,9 @@ I enjoy turning ideas into functional applications. From designing database stru
 
 I believe great software is not just about writing code, but also about solving real-world problems.
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=550\&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95)" alt="Typing SVG" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=550\&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95)" alt="Typing SVG" />
+\</p>
 
 ---
 
@@ -26,19 +28,27 @@ I believe great software is not just about writing code, but also about solving 
 
 ### Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,python,dart,js,ts](https://skillicons.dev/icons?i=php,python,dart,js,ts)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,python,dart,js,ts](https://skillicons.dev/icons?i=php,python,dart,js,ts)" />
+\</p>
 
 ### Backend & Database
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=laravel,mysql,redis,docker](https://skillicons.dev/icons?i=laravel,mysql,redis,docker)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,mysql,redis,docker](https://skillicons.dev/icons?i=laravel,mysql,redis,docker)" />
+\</p>
 
 ### Frontend & Mobile
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,reactnative,flutter,expo](https://skillicons.dev/icons?i=react,reactnative,flutter,expo)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,reactnative,flutter,expo](https://skillicons.dev/icons?i=react,reactnative,flutter,expo)" />
+\</p>
 
 ### Tools & Infrastructure
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux](https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux](https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux)" />
+\</p>
 
 **Other technologies:** Laravel Filament, Laravel Sanctum, Pest, Mapbox, Brevo, REST API, and Google Sign-In.
 
@@ -81,15 +91,16 @@ An educational application designed to make learning more engaging through AI-ge
 **Tech Stack:** Flutter · Laravel · PHP · MySQL · OpenAI API · Reverb
 
 🔗 [Frontend Repository](https://github.com/faridardynugroho-cloud/dialogen_frontend)
+
 🔗 [Backend Repository](https://github.com/faridardynugroho-cloud/dialogen-backend)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=faridardynugroho-cloud&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=faridardynugroho-cloud\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faridardynugroho-cloud&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faridardynugroho-cloud\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=faridardynugroho-cloud&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=faridardynugroho-cloud\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
@@ -107,10 +118,14 @@ An educational application designed to make learning more engaging through AI-ge
 
 I'm always open to learning, sharing ideas, and collaborating on interesting projects.
 
-\<p align="center">   \<a href="mailto\:faridardynugroho\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/faridardynugroho](https://github.com/faridardynugroho)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="mailto\:faridardynugroho\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/faridardynugroho-cloud](https://github.com/faridardynugroho-cloud)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-\<p align="center">   \<i>"Great things are built one commit at a time."\</i> 🚀 \</p>
+\<p align="center">
+&#x20; \<i>"Great things are built one commit at a time."\</i> 🚀
+\</p>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
