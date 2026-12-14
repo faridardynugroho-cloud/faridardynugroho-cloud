@@ -1,7 +1,7 @@
 <svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .title { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #F0F6FC; opacity: 0; animation: fade 1s ease forwards; }
-    .sub   { font: 400 16px 'Segoe UI', Arial, sans-serif; fill: #8B949E; opacity: 0; animation: fade 1s ease 0.5s forwards; }
+    .sub   { font: 400 20px 'Segoe UI', Arial, sans-serif; fill: #8B949E; opacity: 0; animation: fade 1s ease 0.5s forwards; }
     .code  { font: 400 13px 'Courier New', monospace; }
     .cursor { animation: blink 1s steps(1) infinite; }
     @keyframes fade  { to { opacity: 1; } }
@@ -25,7 +25,7 @@
   <!-- Text -->
   <text x="48" y="100" class="title">Hi, I'm Farid Ardy Nugroho</text>
   <rect x="48" y="115" width="64" height="4" rx="2" fill="url(#accent)"/>
-  <text x="48" y="150" class="sub">Full-Stack Developer | Laravel | Vuejs | Flutter | React Native</text>
+  <text x="48" y="150" class="sub">Full-Stack Developer</text>
 
   <!-- Terminal window -->
   <rect x="610" y="40" width="240" height="140" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
