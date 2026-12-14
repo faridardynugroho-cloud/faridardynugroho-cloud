@@ -25,7 +25,7 @@
   <!-- Text -->
   <text x="48" y="100" class="title">Hi, I'm Farid Ardy Nugroho</text>
   <rect x="48" y="115" width="64" height="4" rx="2" fill="url(#accent)"/>
-  <text x="48" y="150" class="sub">Full-Stack Developer | Laravel | Flutter | React Native</text>
+  <text x="48" y="150" class="sub">Full-Stack Developer | Laravel | Vuejs | Flutter | React Native</text>
 
   <!-- Terminal window -->
   <rect x="610" y="40" width="240" height="140" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
