@@ -6,9 +6,7 @@ I enjoy turning ideas into functional applications. From designing database stru
 
 I believe great software is not just about writing code, but also about solving real-world problems.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=550\&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95)" alt="Typing SVG" />
-\</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=50&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code)](https://git.io/typing-svg)
 
 ---
 
