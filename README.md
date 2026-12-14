@@ -1,71 +1,43 @@
-# 👋 Hey, I'm Ardy!
+<h1 align="center">Farid Ardy Nugroho</h1>
+<p align="center"><b>Full-Stack Developer · Laravel Backend & Mobile Applications</b></p>
 
-### `Full-Stack Developer` · `Problem Solver` · `Tech Enthusiast`
-
-I enjoy turning ideas into functional applications. From designing database structures and building backend systems to developing mobile applications and deploying them to production.
-
-I believe great software is not just about writing code, but also about solving real-world problems.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=50&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code)](https://git.io/typing-svg)
+<p align="center">
+  <a href="mailto:faridardynugroho@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0A66C2?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/faridardynugroho-cloud"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🚀 About Me
+## About
 
-- 💻 Full-Stack Developer with an interest in web and mobile application development.
-- ⚙️ Experienced in building RESTful APIs and backend business logic using Laravel.
-- 📱 Developing mobile applications with React Native and Flutter.
-- 🗄️ Interested in database architecture, system design, and application security.
-- ☁️ Exploring server management, Docker, AWS, and deployment workflows.
-- 🧪 Practicing software quality through automated testing with Pest.
-- 🌱 Always learning, experimenting, and improving my development skills.
+Full-stack developer focused on building backend systems with **Laravel** and mobile applications with **Flutter** and **React Native**. I work across the whole stack: database design, REST API development, authentication, business logic, and mobile integration.
 
----
+I care about maintainable code, clear API contracts, and automated testing.
 
-## 🛠️ Tech Stack
+## Core Skills
 
-### Languages
+| Area | Technologies |
+|---|---|
+| **Backend** | PHP, Laravel, REST API, Laravel Sanctum, Laravel Filament |
+| **Mobile** | Flutter (Dart), React Native (Expo) |
+| **Database** | MySQL, Redis, database design & query optimization |
+| **Testing** | Pest (PHP) |
+| **Tools** | Git, GitHub, Postman, Linux, Figma |
 
-![Languages](https://skillicons.dev/icons?i=php,dart,js,ts)
+**Integrations:** Google Sign-In, Mapbox, Brevo
 
-### Backend & Database
+## Currently Learning
 
-![Backend](https://skillicons.dev/icons?i=laravel,mysql,redis,docker)
+- Docker and containerized deployment
+- AWS and cloud infrastructure
+- CI/CD pipelines with GitHub Actions
 
-### Frontend & Mobile
+## Tech Stack
 
-![Frontend](https://skillicons.dev/icons?i=react,vuejs,flutter)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-### Tools & Infrastructure
-
-![Tools](https://skillicons.dev/icons?i=aws,cloudflare,git,github,postman,figma,linux)
-
-**Other technologies:** Laravel Filament, Laravel Sanctum, Pest, Mapbox, Brevo, REST API, and Google Sign-In.
+![PHP](https://skillicons.dev/icons?i=php,laravel,mysql,redis)
+![Mobile](https://skillicons.dev/icons?i=flutter,dart,react)
+![Tools](https://skillicons.dev/icons?i=git,github,postman,linux,docker,aws)
 
 ---
 
-## 🎯 Current Focus
-
-- Building and improving scalable backend architectures.
-- Developing better API integration and application workflows.
-- Exploring DevOps, CI/CD, and cloud infrastructure.
-- Improving software testing and code quality.
-- Turning more ideas into real-world applications.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always open to learning, sharing ideas, and collaborating on interesting projects.
-
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faridardynugroho@gmail.com)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faridardynugroho-cloud)
----
-
-
-<p align="center"><i>"Great things are built one commit at a time."</i> 🚀</p>
-
-<p align="center">⭐ Thanks for visiting my profile!</p>
+<p align="center">Open to collaboration and new opportunities. Feel free to reach out.</p>
