@@ -38,8 +38,8 @@ I care about maintainable code, clear API contracts, and automated testing.
 </p>
 
 ## Connect With Me
-![https://instagram/farid.ardy_n](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![https://www.linkedin.com/in/farid-ardy-nugroho-a2550a383/]({https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white})
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/farid.ardy_n/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farid-ardy-nugroho-a2550a383/)
 
 ---
 <p align="center">Open to collaboration and new opportunities. Feel free to reach out.</p>
