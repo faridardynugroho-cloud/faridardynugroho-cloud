@@ -23,7 +23,7 @@
   <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bg)" stroke="#30363D" stroke-width="2"/>
 
   <!-- Text -->
-  <text x="48" y="100" class="title">Hi, I'm Farid Ardy Nugroho</text>
+  <text x="48" y="100" class="title">Hi, I'm Ardy</text>
   <rect x="48" y="115" width="64" height="4" rx="2" fill="url(#accent)"/>
   <text x="48" y="150" class="sub">Full-Stack Developer</text>
 
