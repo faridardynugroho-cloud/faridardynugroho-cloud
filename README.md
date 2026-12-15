@@ -6,17 +6,17 @@
 
 ---
 
-## About Me
+## 🙋‍♂️ About Me
 
 Full-stack developer focused on building backend systems with **Laravel**, web interfaces with **Vue.js**, and mobile applications with **Flutter** and **React Native**. I work across the whole stack: database design, REST API development, authentication, business logic, and client integration.
 
 I care about maintainable code, clear API contracts, and automated testing.
 
-## Core Skills
+## 👑 Core Skills
 
 | Area | Technologies |
 |---|---|
-| **Backend** | PHP, Laravel, REST API, Laravel Sanctum, Laravel Filament |
+| **Backend** | PHP, Laravel, RESTful API, Laravel Sanctum, Laravel Filament |
 | **Web** | Vue.js, JavaScript |
 | **Mobile** | Flutter (Dart), React Native (Expo) |
 | **Database** | MySQL, Redis, database design & query optimization |
@@ -25,19 +25,19 @@ I care about maintainable code, clear API contracts, and automated testing.
 
 **Integrations:** Google Sign-In, Mapbox, Brevo
 
-## Currently Learning
+## 🤷‍♂️ Currently Learning
 
 - Docker and containerized deployment
 - AWS and cloud infrastructure
 - CI/CD pipelines with GitHub Actions
 
-## Tech Stack
+## 💻 Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,vue,js,flutter,dart,react,git,github,postman,linux,docker,aws" />
 </p>
 
-## Connect With Me
+## 📱 Connect With Me
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/farid.ardy_n/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farid-ardy-nugroho-a2550a383/)
 
