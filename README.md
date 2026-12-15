@@ -6,7 +6,7 @@
 
 ---
 
-## About
+## About Me
 
 Full-stack developer focused on building backend systems with **Laravel**, web interfaces with **Vue.js**, and mobile applications with **Flutter** and **React Native**. I work across the whole stack: database design, REST API development, authentication, business logic, and client integration.
 
